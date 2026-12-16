@@ -1,0 +1,4 @@
+age is 19
+*p is 19
+p holds age's address: yes
+after *p = 20, age is 20

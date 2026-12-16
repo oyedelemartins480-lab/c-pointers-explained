@@ -1,0 +1,2 @@
+by score: Musa(93) Ada(88) Tobi(71) Efe(65)
+by name: Ada(88) Efe(65) Musa(93) Tobi(71)

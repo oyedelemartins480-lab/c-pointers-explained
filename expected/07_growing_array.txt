@@ -1,0 +1,5 @@
+grew to 2
+grew to 4
+grew to 8
+grew to 16
+9 items, room for 16, last is 90

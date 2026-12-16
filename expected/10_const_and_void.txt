@@ -1,0 +1,4 @@
+doubles: 2.5 1.5
+strings: right left
+through look: 6
+look moved: 9
